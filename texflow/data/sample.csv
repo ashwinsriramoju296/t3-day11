@@ -1,0 +1,7 @@
+isic_code,sector,year,establishments,employees,production_value_kwd,raw_materials_kwd,capital_expenditure_kwd,salary_kwd,utilities_kwd,exports_kwd,establishments_with_automation,automation_pct
+13,Textiles,2021,9,11390,2512,8352,18512,2027,723,1636,3,33.3
+13,Textiles,2022,9,11390,2760,8523,15386,2179,756,1747,3,33.3
+13,Textiles,2023,9,11390,4986,5977,17115,2189,650,1777,3,33.3
+14,Wearing apparel,2021,6,3280,2986,1476,2180,762,62,64,3,50.0
+14,Wearing apparel,2022,6,3280,3040,1753,2223,877,71,394,3,50.0
+14,Wearing apparel,2023,6,3280,2956,1837,2333,942,77,22,3,50.0
