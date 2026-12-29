@@ -1,0 +1,27 @@
+id,company,site_city,country,country_iso,in_eu,category,materials,functions,process,status,status_group,wafer_size_mm,finest_node_nm,year_opened,investment_eur_million,employees,capacity_value,capacity_unit
+infineon-technologies-villach-300mm-gan,Infineon Technologies,Villach,Austria,AT,True,volume_specialty,Si;GaN,Analog/mixed-signal;Power,Mature logic;BCD / smart power;Silicon power;SiC & GaN,operational,live,300,,2021,1600.0,,,
+infineon-technologies-villach-200mm-sic,Infineon Technologies,Villach,Austria,AT,True,compound_semi,SiC,Power,SiC & GaN,operational,live,200,,2025,,,,
+infineon-technologies-villach-200mm,Infineon Technologies,Villach,Austria,AT,True,volume_specialty,Si,Analog/mixed-signal;Power,Mature logic;BCD / smart power;Silicon power,operational,live,200,,2000,,,,
+ams-osram-premstaetten-unt-200mm,ams OSRAM,"Premstaetten (Unterpremstaetten, Graz area)",Austria,AT,True,volume_specialty,Si,Analog/mixed-signal;Sensing,Mature logic;BCD / smart power;MEMS & sensors,operational,live,200,180.0,1983,,1300,6500,wafers_per_month
+ams-osram-premstaetten-unt-200mm-2,ams OSRAM,"Premstaetten (Unterpremstaetten, Graz area)",Austria,AT,True,volume_specialty,Si,Analog/mixed-signal;Sensing;Optoelectronics,Mature logic;BCD / smart power;MEMS & sensors;III-V & photonics,under_construction,future,200,,,567.0,,,
+belgan-oudenaarde-150mm-gan,BelGaN,Oudenaarde,Belgium,BE,True,compound_semi,Si;GaN,Analog/mixed-signal;Power,Mature logic;BCD / smart power;SiC & GaN,cancelled,dead,150,350.0,2022,,440,,
+thema-foundries-oudenaarde,Thema Foundries,Oudenaarde,Belgium,BE,True,foundry,,Optoelectronics,III-V & photonics,announced,future,,,,200.0,500,,
+imec-leuven-300mm,imec,Leuven,Belgium,BE,True,rd_pilot,Si,Digital;Memory;Optoelectronics,Leading-edge logic;III-V & photonics,rd_pilot,rd,100/150/200,,,,,,
+imec-leuven-200mm-gan,imec,Leuven,Belgium,BE,True,rd_pilot,Si;GaN,Power;RF;Sensing;Optoelectronics,Mature logic;MEMS & sensors;SiC & GaN;III-V & photonics,operational,live,200,,,,5500,,
+onsemi-roznov-pod-radho-150mm,onsemi,Rožnov pod Radhoštěm,Czech Republic,CZ,True,volume_specialty,Si,Digital;Analog/mixed-signal;Power,Mature logic;Silicon power,operational,live,150,800.0,2003,,1700,,
+onsemi-roznov-pod-radho-200mm-sic,onsemi,Rožnov pod Radhoštěm,Czech Republic,CZ,True,substrate_epi,Si;SiC,,Substrates & epitaxy,expanding,live,150/200,,,95.0,1700,,
+onsemi-roznov-pod-radho-200mm-sic-2,onsemi,Rožnov pod Radhoštěm,Czech Republic,CZ,True,compound_semi,SiC,Power,SiC & GaN,cancelled,dead,200,,,,,,
+topsil-globalwafers-frederikssund-200mm,Topsil GlobalWafers,Frederikssund,Denmark,DK,True,substrate_epi,Si,,Substrates & epitaxy,expanding,live,50/100/125/150/200,,,94.0,,,
+murata-vantaa-150mm,Murata,Vantaa,Finland,FI,True,volume_specialty,Si,Sensing,MEMS & sensors,operational,live,150,,1991,42.0,1000,,
+okmetic-vantaa-200mm-soi,Okmetic,Vantaa,Finland,FI,True,substrate_epi,Si,,Substrates & epitaxy,operational,live,150/200,,1997,,600,,
+okmetic-vantaa-200mm-soi-2,Okmetic,Vantaa,Finland,FI,True,substrate_epi,Si,,Substrates & epitaxy,operational,live,200,,2025,400.0,600,,
+vtt-micronova-espoo-otaniemi-300mm,VTT / Micronova,Espoo (Otaniemi),Finland,FI,True,rd_pilot,Si,Digital;Analog/mixed-signal;Sensing;Optoelectronics,Mature logic;MEMS & sensors;III-V & photonics,rd_pilot,rd,100/150/200,,,,,,
+vtt-kvanttinova-espoo-otaniemi,VTT / Micronova,Espoo (Otaniemi),Finland,FI,True,rd_pilot,Si,Optoelectronics,III-V & photonics,under_construction,future,200/300,,,500.0,,,
+cea-leti-grenoble-200mm-soi,CEA-Leti,Grenoble,France,FR,True,rd_pilot,Si,Digital;Analog/mixed-signal;Power;Sensing,Mature logic;FD-SOI;Silicon power;MEMS & sensors,operational,live,200,,,,,,
+cea-leti-grenoble-300mm-sic,CEA-Leti,Grenoble,France,FR,True,rd_pilot,Si;SiC,Digital;Sensing;Optoelectronics,Mature logic;FD-SOI;MEMS & sensors;SiC & GaN;III-V & photonics,operational,live,300,,2004,300,,,
+cea-leti-grenoble-300mm-soi,CEA-Leti,Grenoble,France,FR,True,rd_pilot,Si,Digital;Memory;Analog/mixed-signal;RF,Leading-edge logic;FD-SOI,operational,live,300,7.0,2026,830.0,,,
+ligentec-corbeil-essonnes-200mm,LIGENTEC,Corbeil-Essonnes,France,FR,True,rd_pilot,Other,Optoelectronics,III-V & photonics,rd_pilot,rd,200,,2022,,,,
+macom-ommic-limeil-brevannes-150mm-gan,MACOM / OMMIC,Limeil-Brevannes,France,FR,True,compound_semi,GaN;GaAs;InP,RF,SiC & GaN;III-V & photonics,operational,live,76/100/150,40.0,,38.5,100,,
+murata-caen-200mm,Murata,Caen,France,FR,True,volume_specialty,Si,RF,,expanding,live,200,,2024,60.0,250,,
+stmicroelectronics-crolles-300mm-soi,STMicroelectronics,Crolles,France,FR,True,volume_logic,Si,Digital;Analog/mixed-signal;RF;Sensing;Optoelectronics,Mature logic;FD-SOI;MEMS & sensors;III-V & photonics,expanding,live,300,28.0,2003,,4300,60667,wafers_per_month_300mm
+stmicroelectronics-crolles-200mm,STMicroelectronics,Crolles,France,FR,True,volume_logic,Si,Di
